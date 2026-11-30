@@ -70,7 +70,7 @@ professional_experience:
     description: "Delivered freelance data analytics engagements across multiple clients, producing over 10 Power BI dashboards with real-time KPI tracking that accelerated decision-making speed by 40% for 15+ stakeholders. Built automated SQL ETL pipelines consolidating multiple data sources at 98% accuracy, and designed A/B tests using Python statistical methods that drove a 15% improvement in customer engagement metrics."
 education:
   - school_name: "Sheridan College"
-    duration: "2025-present"
+    duration: "2025-12/2026"
     degree: "Advanced Diploma"
     department: "Information Systems Engineering"
     awards_achievements:
@@ -82,6 +82,8 @@ education:
 others:
   - title: "Certificates"
     bullets:
+      - "Databricks Certified Data Engineer Associate"
+      - "Databricks Certified Generative AI Engineer Associate"
       - "IBM Data Science Professional Certificate"
       - "DataCamp Power BI Data Analyst Certificate"
       - "PwC Data Analytics Job Simulation"
