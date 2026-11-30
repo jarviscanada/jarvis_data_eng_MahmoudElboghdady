@@ -4,7 +4,7 @@
       "awards_achievements": null,
       "degree": "Advanced Diploma",
       "department": "Information Systems Engineering",
-      "duration": "2025-present",
+      "duration": "2025-12/2026",
       "school_name": "Sheridan College"
     },
     {
@@ -59,6 +59,8 @@
   "others": [
     {
       "bullets": [
+        "Databricks Certified Data Engineer Associate",
+        "Databricks Certified Generative AI Engineer Associate",
         "IBM Data Science Professional Certificate",
         "DataCamp Power BI Data Analyst Certificate",
         "PwC Data Analytics Job Simulation",

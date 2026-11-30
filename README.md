@@ -44,12 +44,14 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_MahmoudElb
 
 
 ## Education
-**Sheridan College (2025-present)**, Advanced Diploma, Information Systems Engineering
+**Sheridan College (2025-12/2026)**, Advanced Diploma, Information Systems Engineering
 
 **University of Alexandria (2015-2019)**, Bachelor of Science, Hotel Management and Hospitality
 
 
 ## Miscellaneous
+- Databricks Certified Data Engineer Associate
+- Databricks Certified Generative AI Engineer Associate
 - IBM Data Science Professional Certificate
 - DataCamp Power BI Data Analyst Certificate
 - PwC Data Analytics Job Simulation
